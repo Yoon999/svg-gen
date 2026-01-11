@@ -1,0 +1,15 @@
+name = "svg-gen"
+main = "src/index.ts"
+compatibility_date = "2026-01-10"
+
+[[r2_buckets]]
+binding = "MY_BUCKET"
+bucket_name = "YOUR_BUCKET_NAME"
+remote = true
+
+[vars]
+R2_PUBLIC_DOMAIN = "YOUR_PUBLIC_DOMAIN_(CAN_BE_EMPTY)"
+
+[observability]
+enabled = true
+head_sampling_rate = 1 # optional. default = 1.
