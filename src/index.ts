@@ -152,19 +152,12 @@ export default {
         </path>
 
         <text x="50" y="710" class="default">
-            야생의 <tspan fill="#000000">${escapeXml(name)}</tspan>은(는) 파이어볼을 사용했다!
+            ${escapeXml(faction)}의 <tspan fill="#000000">${escapeXml(name)}</tspan>은(는) 파이어볼을 사용했다!
         </text>
 
         <text x="50" y="770" class="default">
             효과가 <tspan fill="#8c1e4d">굉장했다</tspan>!
         </text>
-        <!--<text x="18%" y="55%" class="default">
-          「${escapeXml(faction)}」
-        </text>
-        
-        <text x="18%" y="65%" class="default">
-          ${escapeXml(name)}
-        </text>-->
       </svg>
     `;
 
